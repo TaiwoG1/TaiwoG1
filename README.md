@@ -63,6 +63,8 @@ I am a Security Engineer and Cloud Architect, building resilient, production-gra
 
 <h2> AWS:</h2>
 
+- <b> Internal developer platform on AWS: multi-cluster EKS, Terraform, Argo CD, Karpenter, Crossplane, OpenTelemetry and Backstage self-service </b>
+  - [platform-engineering kubernetes eks terraform argocd gitops karpenter crossplane backstage opentelemetry aws](https://github.com/TaiwoG1/InternalDeveloperPlatform-EKS)
 - <b> Terraform Automation: AWS Multi-Region Business Continuity/Disaster Recovery (In Progress) </b>
   - [Configuring Terraform to automate deployment of scalable AWS resources, for backups, replication and failover](https://github.com/TaiwoG1/AWS_DR_Terraform)
 
