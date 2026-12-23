@@ -75,7 +75,8 @@ I am a Security Engineer and Cloud Architect, building resilient, production-gra
   - [Python game development](https://github.com/TaiwoG1/GameOfNim)
 - <b>Student Registry and Academic Ledger System</b>
   - [High availability application for managing Student Lifecycle](https://github.com/TaiwoG1/StudentRegistrationSystem)
-
+- <b>RISC-V Pipeline Simulator: Data Hazards, Forwarding & Branch Prediction</b>
+  - [Built a cycle-accurate five-stage pipeline simulator that reduced modeled data stalls by 96% through forwarding and safe instruction scheduling](https://github.com/TaiwoG1/RISCVPipelineSimulator)
  
 <h3> Certifications:</h2>
 
